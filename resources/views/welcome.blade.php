@@ -9,7 +9,7 @@
         <h2>This is</> my title</h2>
         <p>This be your paragraph</p>
         <marquee><i>this isn't your paragraph</i></marquee>
-        <div><b>I'm a texas tiger, you're a liberal weiner</b></div>
+        <div><b>politics, how tiresome</b></div>
         <ul>
             <li>1.</li>
             <li>2.</li>
