@@ -4,9 +4,25 @@
     <head>
         <title>Workshop#HTML-FORM</title> <!--<title>My Profile</title>-->
         <link rel="stylesheet" href="/css/mycss.css"/>
+
+        <style>
+            h1 {
+                color: #204c7a;
+            }
+            body {
+            background-color: #cee7ff;
+            font-family:    'Agency FB';
+            margin: 0;
+            min-height: 50px;
+            display: grid;
+            place-items: center;
+            text-align: center;
+            }
+        </style>
     </head>
 
     <body>
+
         <h1></h1>
         <form action="#" method="GET">
             <table>
@@ -110,6 +126,15 @@
                     <td>
                         <input type="checkbox" id="AgreeToCollect" name="AgreeToCollect" value="collected">
                         <label for="AgreeToCollect"> I agree to have my data be collected</label><br>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <button type="reset" onclick="location.reload()">Reset</button>
+
+                        &emsp; &emsp; &emsp; &emsp; &emsp;
+                        <button type="submit" onclick="location.reload()">Confirm</button>
                     </td>
                 </tr>
 
