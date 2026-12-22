@@ -22,7 +22,6 @@
     </head>
 
     <body>
-
         <h1></h1>
         <form action="#" method="GET">
             <table>
@@ -126,15 +125,6 @@
                     <td>
                         <input type="checkbox" id="AgreeToCollect" name="AgreeToCollect" value="collected">
                         <label for="AgreeToCollect"> I agree to have my data be collected</label><br>
-                    </td>
-                </tr>
-
-                <tr>
-                    <td>
-                        <button type="reset" onclick="location.reload()">Reset</button>
-
-                        &emsp; &emsp; &emsp; &emsp; &emsp;
-                        <button type="submit" onclick="location.reload()">Confirm</button>
                     </td>
                 </tr>
 
