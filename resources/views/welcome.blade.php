@@ -1,16 +1,32 @@
-<!DOCTYPE HTML>
-
+<!DOCTYPE html>
 <html>
-    <head>
-        <title>Workshop#HTML-FORM</title> <!--<title>My Profile</title>-->
-        <link rel="stylesheet" href="/css/mycss.css"/>
 
-        <style>
+<head>
+    <title>Workshop#CSS-JS</title>
+    <!-- meta -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous">
+    </script>
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <!-- custom css -->
+    <link rel="stylesheet" href="css/mycss.css" />
+
+            <style>
             h1 {
                 color: #204c7a;
             }
             body {
-            background-color: #cee7ff;
+            background-color: #204c7a;
             font-family:    'Agency FB';
             margin: 0;
             min-height: 50px;
@@ -19,119 +35,137 @@
             text-align: center;
             }
         </style>
-    </head>
+</head>
 
-    <body>
-        <h1></h1>
-        <form action="#" method="GET">
-            <table>
-                <thead>
-                <tr>
-                    <th colspan="2">
-                        <h1>Workshop#HTML-FORM</h1>
-                    </th>
-                </tr>
-                </thead>
-                <td>
-                    <b>First Name :</b>
+<body>
+    <div class="container mt-9">
+        <div class="row">
+            <div class="col-2"></div>
+            <div class="col">
 
-                    <input type="text" id="fname" name="fname"><br><br>
-                    <b>Last Name :</b>
+                <h1 id="myh1"></h1>
 
-                    <input type="text" id="fname" name="fname">
-                </td>
+                <form action="#" method="get" data-bs-validate novalidate>
+                    <div class="row">
+                        <div class="sm:col-6 mb-4">
+                            <label for="firstName" class="form-label">ชื่อ</label>
+                            <input type="text" class="form-control" id="fname" name="fname" placeholder=""
+                                value="" required="">
+                            <div class="invalid-feedback">
+                                โปรดระบุชื่อ
+                            </div>
+                        </div>
+                        <div class="sm:col-6  mb-4">
+                            <label for="lname" class="form-label">นามสกุล</label>
+                            <input type="text" class="form-control" id="lname" name="lname" placeholder=""
+                                value="" required="">
+                            <div class="invalid-feedback">
+                                โปรดระบุนามสกุล
+                            </div>
+                        </div>
+                        <div class="sm:col-6 mb-4">
+                            <label for="dob" class="form-label">วัน/เดือน/ปีเกิด</label>
+                            <input type="date" class="form-control" id="dob" name="dob" required />
+                            <div class="invalid-feedback">
+                                โปรดระบุ วัน/เดือน/ปีเกิด
+                            </div>
+                        </div>
+                        <div class="sm:col-6 mb-4">
+                            <label for="age" class="form-label">อายุ</label>
+                            <input type="number"  class="form-control" id="age" name="age" />
+                        </div>
+                        <div class="col-12 mb-4">
+                            <label class="form-label" >เพศ</label>
+                            <div class="form-field">
+                                <input id="radio-m" name="gender" type="radio" class="radio" required="">
+                                <label for="radio-m">ชาย</label>
+                            </div>
+                            <div class="form-field">
+                                <input id="radio-f" name="gender" type="radio" class="radio" required="">
+                                <label for="radio-f">หญิง</label>
+                            </div>
+                        </div>
+                        <div class="col-12 mb-4">
+                            <label class="form-label" >รูป</label>
+                            <div class="input-group mb-3">
+                                <label class="input-group-text" for="picture">Upload</label>
+                                <input type="file" class="form-control" name="picture" id="picture">
+                            </div>
+                        </div>
+                        <div class="col-12 mb-4">
+                            <label class="form-label">ที่อยู่</label>
+                            <textarea class="form-control" name="address" id="address" rows="5"></textarea>
+                        </div>
+                        <div class="col-12 mb-4">
+                            <label class="form-label">สีที่ชอบ</label>
+                            <select name="mycolor" id="mycolor" class="form-control">
+                                <option>สีแดง</option>
+                                <option>สีน้ำเงิน</option>
+                                <option>สีเหลือง</option>
+                                <option>สีเขียว</option>
+                            </select>
+                        </div>
+                        <div class="col-12 mb-4">
+                            <label class="form-label">แนวเพลงที่ชอบ
+                            <div class="form-field">
+                                <input type="radio"  class="radio" id="radio-s1" value="s1" name="song"required="" />
+                                <label for="radio-s1">Classical</label>
+                            </div>
+                            <div class="form-field">
+                                <input type="radio"  class="radio" id="radio-s2" value="s2" name="song"required="" />
+                                <label for="radio-s1">Rock</label>
+                            </div>
+                            <div class="form-field">
+                                <input type="radio"  class="radio" id="radio-s3" value="s3" name="song"required="" />
+                                <label for="radio-s1">Etc</label>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-field">
+                                <input type="checkbox" id="consent" name="consent" class="check">
+                                <label for="consent">ยินยอมให้เก็บข้อมูล</label>
+                            </div>
+                        </div>
+                        <hr class="my-4">
+                        <div class="col-12 mb-9 ">
+                            <div class="d-flex justify-content-between">
+                            <input type="reset" class="btn-outline theme-secondary">
+                            <input type="Submit" class="btn-solid theme-success">
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="col-2"></div>
+        </div>
+    </div>
 
-                <tr>
-                    <td>
-                    <br><b>Birth MM/DD/YYYY :</b>
+    <script>
+        console.log("" + 1 + 0);
+        console.log("" - 1 + 0);
+        console.log(true + false);
+        console.log(6 / "3");
+        console.log("2" * "3");
+        console.log(4 + 5 + "px");
+        console.log("$" + 4 + 5);
+        console.log("4" - 2);
+        console.log("4px" - 2);
+        console.log(" -9 " + 5);
+        console.log(" -9 " - 5);
+        console.log(null + 1);
+        console.log(undefined + 1);
+        console.log(" \t \n" - 2);
 
-                    <input type="date" id="Birthdate" name="Birthdate">
-                    </td>
-                </tr>
+        document.getElementById("myh1").innerHTML = "MyH1 Text"
 
-                <tr>
-                    <td>
-                    <b>Age:</b>
-                    <input type="number" id="Birthdate" name="Birthdate">
-                    </td>
-                </tr>
+        const btn = document.getElementById("mybtn");
 
-                <tr>
-                    <td>
-                    <b>Gender:</b>
-                <input type="radio" id="Man" name="Gender" value="Man">
-                <label for="Man">Man</label>
+        btn.addEventListener("click", function() {
+            document.getElementById("localtion").innerHTML = `<h1>${i++}</h1>`;
+        });
 
-                <input type="radio" id="Woman" name="Gender" value="Woman">
-                <label for="Woman">Woman</label>
+    </script>
 
-                    </td>
-                </tr>
+</body>
 
-                <tr>
-                    <td>
-                    </td>
-                </tr>
-
-                <tr>
-                    <td><br><br>
-                    <label for="myfile"><b>Your Picture :</b></label>
-                    <input type="file" id="myfile" name="myfile">
-                    </td>
-                </tr>
-
-                <tr>
-                    <td>
-                        <b>Your Address :</b><br/>
-                        <textarea rows="4" cols="30"></textarea>
-                    </td>
-                </tr>
-
-                <tr>
-                    <td>
-                        <b>Favorite Color :</b>
-                        <!--<select name="snacks" id="food-select">
-                        <optgroup label="Fruits">
-                            <option value="apple">Apple</option>
-                            <option value="orange">Orange</option>
-                        </optgroup>-->
-                        <select name="Color" id="food-select">
-                            <option value="Red">Red</option>
-                            <option value="Green">Green</option>
-                            <option value="Blue">Blue</option>
-                            <option value="Sky Blue">Green</option>
-                        </select>
-                    </td>
-                </tr>
-
-                <tr>
-                    <td>
-                    <b>Preferred Genre:</b>
-                <input type="radio" id="Rock" name="Rock" value="Rock">
-                <label for="Rock">Rock</label>
-
-                <input type="radio" id="Classical" name="Classical" value="Classical">
-                <label for="Classical">Classical</label>
-
-                <input type="radio" id="Pop" name="Pop" value="Pop">
-                <label for="Pop">Pop</label>
-
-                <input type="radio" id="Etc" name="Etc" value="Etc">
-                <label for="Etc">Etc</label>
-                    </td>
-                </tr>
-
-                <tr>
-                    <td>
-                        <input type="checkbox" id="AgreeToCollect" name="AgreeToCollect" value="collected">
-                        <label for="AgreeToCollect"> I agree to have my data be collected</label><br>
-                    </td>
-                </tr>
-
-
-            </table>
-        </form>
-
-
-    </body>
 </html>
